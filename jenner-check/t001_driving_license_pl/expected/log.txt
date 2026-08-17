@@ -1,0 +1,91 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA tab_entry
+
+NOTE: Processing inline DATALINES (48 lines)
+
+NOTE: Read 48 rows from DATALINES.
+NOTE: Wrote tab_entry (48 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tab_entry
+
+
+NOTE: Read 48 rows from tab_entry.
+NOTE: Wrote tab_entry (48 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tab_dict_area
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote tab_dict_area (16 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table tab_data created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table tab_area_stats created.
+NOTE: PROC SQL statement used.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=JPG).
+NOTE: PROC SGPLOT data=tab_area_stats
+
+NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Area.jpg
+NOTE: ODS Graphics is OFF.
+NOTE: PROC SQL 
+
+NOTE: Table tab_gender_stats created.
+NOTE: PROC SQL statement used.
+NOTE: DATA tab_gender_stats
+
+
+NOTE: Read 2 rows from tab_gender_stats.
+NOTE: Wrote tab_gender_stats (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=JPG).
+NOTE: PROC SGPLOT data=tab_gender_stats
+
+NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Gender.jpg
+NOTE: ODS Graphics is OFF.
+NOTE: PROC SQL 
+
+NOTE: Table tab_mean_area_age created.
+NOTE: PROC SQL statement used.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=JPG).
+NOTE: PROC SGPLOT data=tab_mean_area_age
+
+NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Area_Age.jpg
+NOTE: ODS Graphics is OFF.
+NOTE: PROC SQL 
+
+NOTE: Table tab_mean_age_gender created.
+NOTE: PROC SQL statement used.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=JPG).
+NOTE: PROC SGPLOT data=tab_mean_age_gender
+
+NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Gender_Age.jpg
+NOTE: ODS Graphics is OFF.
+NOTE: PROC PRINT data=tab_area_stats
+
+NOTE: PROC PRINT completed: 16 observations printed, 2 variables
+NOTE: PROC PRINT data=tab_gender_stats
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC PRINT data=tab_mean_area_age
+
+NOTE: PROC PRINT completed: 16 observations printed, 2 variables
+NOTE: PROC PRINT data=tab_mean_age_gender
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

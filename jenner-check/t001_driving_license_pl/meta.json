@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_driving_license_pl",
+  "source_file": "DRIVING_LICENSE_PL.sas",
+  "source_blob_sha": "292585c167396f466b8109e21e7074cb58a9cf26",
+  "source_commit": "e445995f5fead2807675e785b5411faa86d44cfd",
+  "notes": "Full pipeline: PROC HTTP download of dane.gov.pl driving-license CSV replaced with an inline DATALINES sample (48 rows, 3 per province, drawn from the repo's own DATA/driving_license.csv), kod_woj read numeric so PROC SQL's implicit char-to-numeric join matches (see set/ regression test for the PROC SQL bug this surfaced), ODS image path redirected to ./output/. Province dictionary, SQL grouping, and all four PROC SGPLOT charts are the author's own code unmodified."
+}

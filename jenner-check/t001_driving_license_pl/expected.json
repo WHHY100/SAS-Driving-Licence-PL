@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T13:01:00Z",
+  "_captured_run_id": "r_e7244eb64064446884ca55637d66a021",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tab_entry (48 rows, 6 columns).",
+    "NOTE: Table tab_area_stats created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Area.jpg",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/Driv_Lic_Per_Gender_Age.jpg",
+    "NOTE: PROC PRINT completed: 16 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
