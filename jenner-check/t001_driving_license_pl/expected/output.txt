@@ -1,0 +1,48 @@
+
+                area_name  sum_drv_lic
+-------------------------  -----------
+WOJ. DOLNOSKASKIE                    3
+WOJ. KUJAWSKO-POMORSKIE              3
+WOJ. LUBELSKIE                       3
+WOJ. LUBUSKIE                        3
+WOJ. MAZOWIECKIE                     3
+WOJ. MAŁOPOLSKIE                     3
+WOJ. OPOLSKIE                        3
+WOJ. PODKARPACKIE                    3
+WOJ. PODLASKIE                       3
+WOJ. POMORSKIE                       3
+WOJ. WARMIŃSKO-MAZURSKIE             3
+WOJ. WIELKOPOLSKIE                   3
+WOJ. ZACHODNIOPOMORSKIE              3
+WOJ. ŁÓDZKIE                         3
+WOJ. ŚLĄSKIE                         3
+WOJ. ŚWIĘTOKRZYSKIE                  3
+
+sum_driv_lic  gender
+------------  ------
+          26  F
+          22  M
+
+                area_name  mean_age
+-------------------------  --------
+WOJ. DOLNOSKASKIE                41
+WOJ. KUJAWSKO-POMORSKIE          49
+WOJ. LUBELSKIE                   39
+WOJ. LUBUSKIE                    27
+WOJ. MAZOWIECKIE                 59
+WOJ. MAŁOPOLSKIE                 51
+WOJ. OPOLSKIE                    41
+WOJ. PODKARPACKIE                27
+WOJ. PODLASKIE                   45
+WOJ. POMORSKIE                   42
+WOJ. WARMIŃSKO-MAZURSKIE         50
+WOJ. WIELKOPOLSKIE               36
+WOJ. ZACHODNIOPOMORSKIE          29
+WOJ. ŁÓDZKIE                     35
+WOJ. ŚLĄSKIE                     37
+WOJ. ŚWIĘTOKRZYSKIE              49
+
+gender  mean_age
+------  --------
+F             43
+M             39
